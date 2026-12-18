@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.carlosfachal.rutaferrol",
+    "sha256_cert_fingerprints": ["02:41:83:D3:7F:2A:0F:A7:D4:64:F4:0E:79:A2:29:E2:7F:DC:7D:58:F4:FB:FF:9B:97:F0:8F:FF:95:20:80:73"]
+  }
+}]
